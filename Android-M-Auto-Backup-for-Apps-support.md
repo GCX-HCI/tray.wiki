@@ -58,7 +58,7 @@ Add **one** (**you cannot use both!**) of the Tray rules to your `/res/raw/mybac
 
 You can define modules to be `user` or `device` specific in the constructor as 4th parameter.
 
-Use `TrayStorage.Type.USER` to backup the preferences saved in this module and `TrayStorage.Type.DEVICE` to exclude those preferences from the backup.
+Use `TrayStorage.Type.USER` to backup the preferences saved in this module and `TrayStorage.Type.DEVICE` to exclude those preferences from the backup. `TrayStorage.Type.USER` is default
 
 ```java
 private class MyPreference extends TrayPreferences {
