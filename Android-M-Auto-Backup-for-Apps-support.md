@@ -28,7 +28,7 @@ Add a reference to a backup definition reference with `fullBackupContent` to you
 </manifest>
 ```
 
-Add **one** (**you cannot use both!**) of the Tray rules to your `/res/raw/mybackupscheme.xml`, either exclude or include:
+Add **one** (**you cannot use both!**) of the Tray rules to your `/res/xml/mybackupscheme.xml`, either exclude or include:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
