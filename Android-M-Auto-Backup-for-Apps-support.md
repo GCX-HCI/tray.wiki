@@ -50,8 +50,8 @@ Add **one** (**you cannot use both!**) of the Tray rules to your `/res/xml/mybac
 
 |tag|description|
 |:---|:---|
-|`<exclude>`|the system backs up *only the resources specified* with this element.|
-|`<include>`|The system backs up *all data in your app, except for resources specified* with this element.|
+|`<include>`|the system backs up *only the resources specified* with this element.|
+|`<exclude>`|The system backs up *all data in your app, except for resources specified* with this element.|
 **You cannot use both!**
 
 ## Implementation
