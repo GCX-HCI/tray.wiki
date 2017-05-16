@@ -1,4 +1,4 @@
-The new [Android M Auto Backup for Apps](https://developer.android.com/preview/backup/index.html) feature backups all app data automatically when an app is installed on an Android M Device. This can cause big problems when unwanted data gets restored from a backup, such as a device specific GCM registration ID.
+The new [Android M Auto Backup for Apps](https://developer.android.com/guide/topics/data/autobackup.html) feature backups all app data automatically when an app is installed on an Android M Device. This can cause big problems when unwanted data gets restored from a backup, such as a device specific GCM registration ID.
 
 
 From the [Android Documentation](https://developer.android.com/preview/backup/index.html#issues):
