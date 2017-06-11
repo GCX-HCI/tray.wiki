@@ -28,7 +28,7 @@ Make sure you set a different authority for debug and release builds as well as 
 If you are using different applicationIds for different buildTypes of flavors, there are several methods to overcome this problem:
 1. If you only want to separate debug and release build **or** distinct between different flavors, read [this](https://blog.grandcentrix.net/how-to-install-different-app-variants-on-one-android-device/) article.
 2. If you want to have `{applicationId}[.flavor][.buildType]`, you may use the `buildVariant` overlay by
-  1. removing all `resValue ...` lines from `build.gradle`
-  2. create `strings.xml` for each overlays (such as `flavor1`, `flavor1Debug`, `flavor2`, `flavor2Debug`)
-  3. specifying `<string name="tray__authority">your.application.id.flavor.buildType.tray</string>` in each `strings.xml`
-  4. **NOTE** for this method, you would have to create the appropriate `strings.xml` for every `buildVariant`, or it fall-back to `defaultVariant`.
+    1. removing all `resValue ...` lines from `build.gradle`
+    2. create `strings.xml` for each overlays (such as `flavor1`, `flavor1Debug`, `flavor2`, `flavor2Debug`)
+    3. specifying `<string name="tray__authority">your.application.id.flavor.buildType.tray</string>` in each `strings.xml`
+    4. **NOTE** for this method, you would have to create the appropriate `strings.xml` for every `buildVariant`, or it fall-back to `defaultVariant`.
